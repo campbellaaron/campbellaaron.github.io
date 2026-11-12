@@ -1,25 +1,23 @@
-import './App.scss';
-import Navbar from './components/NavBar/navbar';
-import Intro from './components/Intro/intro';
-import About from './components/About/about';
-import Portfolio from './components/Portfolio/portfolio';
-import Contact from './components/Contact/contact';
-import Footer from './components/Footer/footer';
+import "./App.scss";
+import Navbar from "./components/NavBar/navbar";
+import Intro from "./components/Intro/intro";
+import About from "./components/About/about";
+import Portfolio from "./components/Portfolio/portfolio";
+import Contact from "./components/Contact/contact";
+import Footer from "./components/Footer/footer";
 
-function App() {
+export default function App() {
   return (
-    <><div className="App container">
-      <header className="App-header">
-      </header>
-      <main>
-        <Navbar />
+    <>
+      <a className="skip-link" href="#main-content">Skip to content</a>
+      <Navbar />
+      <main id="main-content" tabIndex={-1}>
         <Intro />
-        <About />
         <Portfolio />
+        <About />
         <Contact />
       </main>
-    </div><Footer /></>
+      <Footer />
+    </>
   );
 }
-
-export default App;

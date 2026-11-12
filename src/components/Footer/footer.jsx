@@ -1,13 +1,10 @@
-import React from 'react';
-
-const Footer = () => {
-  const year = new Date().getFullYear(); // Get the current year
-
+export default function Footer() {
   return (
-    <footer className="footer">
-      <p>Copyright &copy; {year} Aaron W. Campbell</p>
+    <footer className="site-footer">
+      <div className="shell footer">
+        <p>© {new Date().getFullYear()} Aaron W. Campbell</p>
+        <a className="text-link" href="#intro">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
     </footer>
   );
-};
-
-export default Footer;
+}

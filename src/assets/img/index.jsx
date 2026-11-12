@@ -7,7 +7,6 @@ const IMAGES = {
     logoAWC: require('../img/logo.png'),
     logoWP: require('../img/wp-logo.png'),
     logoMarketing: require('../img/skillsDigitalMarketing.png'),
-    imageAWC: require('../img/awc.png'),
     iconBriefcase: require('../img/briefcase.png'),
     iconChat: require('../img/chaticon.png'),
     iconMenu: require('../img/menu-icon.png'),
