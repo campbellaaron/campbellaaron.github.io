@@ -6,14 +6,17 @@ import Portfolio from "./components/Portfolio/portfolio";
 import Contact from "./components/Contact/contact";
 import Footer from "./components/Footer/footer";
 
+import { getPortfolioView } from "./portfolioViews";
+
 export default function App() {
+  const view = getPortfolioView(window.location.search);
   return (
     <>
       <a className="skip-link" href="#main-content">Skip to content</a>
-      <Navbar />
+      <Navbar view={view} />
       <main id="main-content" tabIndex={-1}>
-        <Intro />
-        <Portfolio />
+        <Intro view={view} />
+        <Portfolio view={view} />
         <About />
         <Contact />
       </main>

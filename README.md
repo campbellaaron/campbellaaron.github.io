@@ -68,3 +68,14 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+### Portfolio views and featured projects
+
+The Web Development view is available at `/?work=web` and Game Development
+at `/?work=games`. Both URLs load directly on GitHub Pages.
+
+In [`src/portfolioViews.js`](src/portfolioViews.js), set `featuredProjectId`
+under `home`, `web`, or `games` to any ID from
+[`projects.js`](src/components/Portfolio/projects.js). The card picks up the
+project's title, image, tech stack (when available), and link automatically.
+Set the value to `null` to hide the card on that view.

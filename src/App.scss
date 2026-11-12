@@ -390,3 +390,36 @@ h2 { font-size: clamp(2.8rem, 5.3vw, 4.65rem); line-height: .96; }
   .wordmark > span:last-child { display: none; }
   .contact-form__fields { grid-template-columns: 1fr; }
 }
+
+.nav__links a[aria-current="page"] {
+  color: var(--green);
+  text-decoration: underline;
+  text-underline-offset: .35em;
+}
+
+.intro--text-only { grid-template-columns: minmax(0, 1fr); }
+.feature__icon { flex-shrink: 0; }
+.section-heading + .visually-hidden + .project-grid { margin-top: 23px; }
+
+@media (max-width: 760px) {
+  .nav {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 4px 14px;
+    padding-block: 10px;
+  }
+
+  .nav__links {
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 4px 14px;
+  }
+
+  .nav__links a { font-size: .81rem; }
+}
+
+@media (max-width: 360px) {
+  .wordmark > span:last-child { display: inline; }
+  .nav__links { column-gap: 8px; }
+  .nav__links .nav__contact { padding-inline: 5px; }
+}

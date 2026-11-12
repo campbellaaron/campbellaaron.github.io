@@ -12,29 +12,37 @@ const categories = [
 ];
 const categoryNames = Object.fromEntries(categories);
 
-export default function Portfolio() {
-  const [category, setCategory] = useState("selected");
-  const visibleProjects = projects.filter((project) =>
+export default function Portfolio({ view }) {
+  const [category, setCategory] = useState(view.categories ? "all" : "selected");
+  const viewProjects = view.categories
+    ? projects.filter((project) => view.categories.includes(project.category))
+    : projects;
+  const visibleProjects = viewProjects.filter((project) =>
     category === "all" || project.category === category || (category === "selected" && project.selected)
   );
+  const filters = view.categories
+    ? categories.filter(([value]) => value === "all" || view.categories.includes(value))
+    : [["selected", "Selected"], ...categories];
 
   return (
     <section id="portfolio" className="shell work" aria-labelledby="work-heading">
       <div className="section-heading">
-        <h2 id="work-heading">Projects</h2>
-        <p>Commercial games, client sites, and web apps.</p>
+        <h2 id="work-heading">{view.galleryTitle}</h2>
+        <p>{view.galleryDescription}</p>
       </div>
-      <div className="filters" role="group" aria-label="Filter projects">
-        {[["selected", "Selected"], ...categories].map(([value, label]) => (
-          <button key={value} type="button" aria-pressed={category === value} onClick={() => setCategory(value)}>
-            {label}
-          </button>
-        ))}
-      </div>
+      {filters.length > 2 && (
+        <div className="filters" role="group" aria-label="Filter projects">
+          {filters.map(([value, label]) => (
+            <button key={value} type="button" aria-pressed={category === value} onClick={() => setCategory(value)}>
+              {label}
+            </button>
+          ))}
+        </div>
+      )}
       <p className="visually-hidden" role="status">{visibleProjects.length} projects shown</p>
       <div className="project-grid">
         {visibleProjects.map((project) => (
-          <article key={project.href} className="project">
+          <article key={project.id} className="project">
             <div className="project__media">
               <img src={project.image} alt="" loading="lazy" decoding="async" />
             </div>

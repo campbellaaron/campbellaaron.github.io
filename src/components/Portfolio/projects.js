@@ -2,6 +2,7 @@ import IMAGES from "../../assets/img";
 
 export const projects = [
   {
+    id: "the-wake-event",
     category: "gamedev",
     image: IMAGES.projTheWakeEvent,
     href: "https://store.steampowered.com/app/4757720/The_Wake_Event/",
@@ -11,6 +12,7 @@ export const projects = [
     selected: true,
   },
   {
+    id: "headline-booster",
     category: "wordpress",
     image: IMAGES.projHeadlineBooster,
     href: "https://wordpress.org/plugins/headline-booster-ai-title-suggestions/",
@@ -20,6 +22,7 @@ export const projects = [
     selected: true,
   },
   {
+    id: "lickbeans-interactive",
     category: "wordpress",
     image: IMAGES.projLbiSite,
     href: "https://lickbeansinteractive.com",
@@ -29,6 +32,7 @@ export const projects = [
     selected: true,
   },
   {
+    id: "laravel-project-management",
     category: "misc",
     image: IMAGES.laravelPM,
     href: "https://github.com/campbellaaron/laravel-project-management",
@@ -38,6 +42,7 @@ export const projects = [
     selected: true,
   },
   {
+    id: "crew-chat",
     category: "react",
     image: IMAGES.projCrewChat,
     href: "https://mern-group-chat.onrender.com",
@@ -47,6 +52,7 @@ export const projects = [
     selected: true,
   },
   {
+    id: "marketing-data",
     category: "marketing",
     image: IMAGES.projMarketingData,
     href: "/assets/docs/draw-insights-from-marketing-data-aaronc.pdf",
@@ -54,6 +60,7 @@ export const projects = [
     description: "A Google Ads performance report built using mock client data. Interpreted ad performance using KPIs and visualizations, and provided strategic recommendations.",
   },
   {
+    id: "marketing-content",
     category: "marketing",
     image: IMAGES.projMarketingContent,
     href: "/assets/docs/marketing-your-content-project-aaronc.pdf",
@@ -61,6 +68,7 @@ export const projects = [
     description: "Created a content marketing strategy that aligns with the buyer journey, developed campaign goals, and selected optimal distribution channels.",
   },
   {
+    id: "ready-to-market",
     category: "marketing",
     image: IMAGES.projReadyToMarket,
     href: "/assets/docs/get-ready-to-market-project-aaronc.pdf",
@@ -68,6 +76,7 @@ export const projects = [
     description: "Defined buyer personas and customer journey stages, crafted campaign objectives and KPIs, and prepared messaging aligned with audience segments.",
   },
   {
+    id: "comic-book-crud",
     category: "dotnet",
     image: IMAGES.projComicCrud,
     href: "https://comicbooksweb20240714221856.azurewebsites.net/",
@@ -77,6 +86,7 @@ export const projects = [
     selected: true,
   },
   {
+    id: "wissenschaft-statt-tierversuche",
     category: "wordpress",
     image: IMAGES.projPETAwissen,
     href: "https://wissenschaft-statt-tierversuche.de/",
@@ -84,6 +94,7 @@ export const projects = [
     description: "One of the few PETA Germany sites I worked on.",
   },
   {
+    id: "veganstart",
     category: "wordpress",
     image: IMAGES.projPETAveganStart,
     href: "https://www.veganstart.de/",
@@ -91,6 +102,7 @@ export const projects = [
     description: "PETA Germany site to promote a 30-day program for going vegan. Hero was one of many custom blocks built as a separate plugin.",
   },
   {
+    id: "dissection-kills",
     category: "misc",
     image: IMAGES.projPETA2Dissection,
     href: "https://dissection.peta2.com",
@@ -98,6 +110,7 @@ export const projects = [
     description: "A non-WordPress PHP website under the peta2 campaign to bring awareness about the dangers and unethical practice of animal dissection in schools.",
   },
   {
+    id: "maac",
     category: "wordpress",
     image: IMAGES.projMAAC,
     href: "https://maacinc.com/",
@@ -105,6 +118,7 @@ export const projects = [
     description: "The new WordPress site built for MAAC, based out of West Virginia.",
   },
   {
+    id: "indiana-farmers-market",
     category: "wordpress",
     image: IMAGES.projINFMCP,
     href: "https://infmcp.org/",
@@ -112,6 +126,7 @@ export const projects = [
     description: "A custom theme built using custom PHP development and Elementor in WordPress for a client in Indiana (Aspect6 is the company who contracted it).",
   },
   {
+    id: "star-technologies",
     category: "wordpress",
     image: IMAGES.projStarTech,
     href: "https://startech-llc.com/",
@@ -119,6 +134,7 @@ export const projects = [
     description: "A custom-built WordPress theme for a manufacturing client in West Virginia",
   },
   {
+    id: "survival-horror-8436",
     category: "gamedev",
     image: IMAGES.projSurvival,
     href: "https://store.steampowered.com/app/1565290/Survival_Horror_8436/",
@@ -126,6 +142,7 @@ export const projects = [
     description: "A small cat-n-mouse style survival horror game made in Unreal Engine 4",
   },
   {
+    id: "scavenger-roguelike",
     category: "gamedev",
     image: IMAGES.projRoguelike,
     href: "https://play.unity.com/api/v1/games/game/84092676-9c69-40db-8d9e-2123a1d788aa/build/latest/frame",
@@ -133,6 +150,7 @@ export const projects = [
     description: "A turn-based dungeon crawler built in Unity. This project expands on the classic 2D Roguelike framework with robust custom systems including persistent save data, RPG statistics, and reactive enemy AI.",
   },
   {
+    id: "performance-review",
     category: "gamedev",
     image: IMAGES.projPerformanceReview,
     href: "https://play.unity.com/en/games/d667db5c-a39d-435e-a5e1-74d079a71e9f/performance-review",
@@ -140,6 +158,7 @@ export const projects = [
     description: "A stealth comedy about hiding from Boss Man, faking productivity, completing office tasks, and making it to 5 PM.",
   },
   {
+    id: "platformer-prototype",
     category: "gamedev",
     image: IMAGES.proj3dPlatform,
     href: "https://play.unity.com/p/65f506a509d62c0153ea6421",
@@ -147,6 +166,7 @@ export const projects = [
     description: "One of the Zenva course games, \"Making Your First 3D Game\", but this has sound effects and music and a ScriptableObjects scoring system.",
   },
   {
+    id: "tuhawt-weather",
     category: "react",
     image: IMAGES.projWeather,
     href: "https://polite-sea-007e0730f.1.azurestaticapps.net/",
@@ -154,5 +174,3 @@ export const projects = [
     description: "A React web app using the OpenWeatherMap API to pull in weather data (U.S.-based only)",
   },
 ];
-
-export const featuredProject = projects[0];
