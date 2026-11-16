@@ -30,7 +30,7 @@ const IMAGES = {
     projMarketingData: require('../img/draw-insights-from-marketing-data.png'),
     projMarketingContent: require('../img/marketing-your-content.png'),
     projReadyToMarket: require('../img/get-ready-to-market.png'),
-    projTheWakeEvent: require('../img/thewakeevent-title.png'),
+    projTheWakeEvent: require('../img/wake-event-argus-research-station-lickbeans-interactive.png'),
     projHeadlineBooster: require('../img/headline-booster-screenshot.png'),
 }
 
