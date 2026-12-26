@@ -1,5 +1,9 @@
 
 const IMAGES = {
+    projWorldTech: require('./wtit-current.jpg'),
+    projCloudRed: require('./cloud-red-current.jpg'),
+    projLuckyBreak: require('./lucky-break-jam.png'),
+    projDungeon: require('./dungeon-jam.png'),
     laravelPM: require('../img/laravelPM.png'),
     logoAdobe: require('../img/adobe-logo.png'),
     logoArtStation: require('../img/artstation-logo.png'),

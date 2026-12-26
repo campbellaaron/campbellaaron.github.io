@@ -4,6 +4,7 @@ import Intro from "./components/Intro/intro";
 import About from "./components/About/about";
 import Portfolio from "./components/Portfolio/portfolio";
 import Contact from "./components/Contact/contact";
+import Experience from "./components/Experience/experience";
 import Footer from "./components/Footer/footer";
 
 import { getPortfolioView } from "./portfolioViews";
@@ -18,6 +19,7 @@ export default function App() {
         <Intro view={view} />
         <Portfolio view={view} />
         <About />
+        <Experience />
         <Contact />
       </main>
       <Footer />

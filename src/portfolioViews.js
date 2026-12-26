@@ -14,10 +14,10 @@ export const portfolioViews = {
   web: {
     label: "Web Development",
     href: "/?work=web",
-    featuredProjectId: "headline-booster",
+    featuredProjectId: "worldtech-it",
     headline: "I build full-stack",
     emphasis: "web experiences.",
-    intro: "I build WordPress plugins, client sites, and web apps with PHP, React, Next.js, and ASP.NET Core.",
+    intro: "I bring 4+ years of professional web development experience to WordPress sites, publishing automation, and full-stack applications.",
     galleryTitle: "Web projects",
     galleryDescription: "Published plugins, client websites, and full-stack applications.",
     categories: ["wordpress", "react", "dotnet", "misc"],
