@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.112cd363.css",
-    "main.js": "/static/js/main.cd5280d9.js",
+    "main.js": "/static/js/main.ed33e8d0.js",
     "static/media/react-weather-screenshot.png": "/static/media/react-weather-screenshot.f31460bc9f9faa5ea897.png",
     "static/media/fast-change-screen.png": "/static/media/fast-change-screen.ba820fbca818489ae75c.png",
     "static/media/wake-event-argus-research-station-lickbeans-interactive.png": "/static/media/wake-event-argus-research-station-lickbeans-interactive.27b16b1460fc6f0209c7.png",
@@ -36,10 +36,10 @@
     "static/media/get-ready-to-market.png": "/static/media/get-ready-to-market.8189d60b6569b6140395.png",
     "index.html": "/index.html",
     "main.112cd363.css.map": "/static/css/main.112cd363.css.map",
-    "main.cd5280d9.js.map": "/static/js/main.cd5280d9.js.map"
+    "main.ed33e8d0.js.map": "/static/js/main.ed33e8d0.js.map"
   },
   "entrypoints": [
     "static/css/main.112cd363.css",
-    "static/js/main.cd5280d9.js"
+    "static/js/main.ed33e8d0.js"
   ]
 }
