@@ -12,7 +12,7 @@ export default function Intro({ view }) {
         </p>
         <div className="intro__actions">
           <a className="button button--primary" href="#portfolio">Explore my work <span aria-hidden="true">↓</span></a>
-          <a className="text-link" href="https://github.com/campbellaaron">GitHub <span className="arrow-up-right" aria-hidden="true" /></a>
+          <a className="text-link" href="https://github.com/campbellaaron" target="_blank" rel="noopener noreferrer">GitHub <span className="arrow-up-right" aria-hidden="true" /></a>
         </div>
       </div>
       {featuredProject && (
@@ -20,7 +20,7 @@ export default function Intro({ view }) {
           <img src={featuredProject.image} alt="" fetchPriority="high" />
           <figcaption>
             <p className="eyebrow">Featured project{featuredProject.stack && ` · ${featuredProject.stack}`}</p>
-            <a className="feature__link" href={featuredProject.href}>
+            <a className="feature__link" href={featuredProject.href} target="_blank" rel="noopener noreferrer">
               {featuredProject.title}
               <span className="feature__icon" aria-hidden="true"><span className="arrow-up-right" /></span>
             </a>
